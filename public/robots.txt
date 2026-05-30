@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comparatifcabinet.fr/api/sitemap.xml
